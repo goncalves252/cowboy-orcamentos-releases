@@ -11,6 +11,9 @@ Crie orçamentos no Windows, salve o histórico no computador e gere PDFs em for
 3. Em **Orçamentos**, preencha os itens e selecione a forma de pagamento. Se ainda não tiver definido como receber, mantenha **A combinar**.
 4. Em **Desconto**, escolha **R$** ou **%** antes de digitar. Trocar o tipo zera o campo. O percentual aceita até duas casas decimais, como 12,5%. O valor em reais acompanha as alterações dos itens e aparece no PDF.
 5. Use **Ctrl + S** para salvar no histórico ou **Salvar PDF** para gerar o documento. O nome sugerido inclui o cliente e o número do orçamento. Você pode alterá-lo antes de salvar.
+6. **Imprimir** ou **Ctrl + P** abre diretamente o diálogo do Windows. Escolha a impressora, as páginas e as cópias disponíveis e confirme. Cancelar mantém o orçamento no histórico sem enviar a impressão.
+
+Em **Empresa**, ative **Usar a logo como marca-d’água** e salve. O PDF e a impressão mostram a logo bem clara no centro de cada página e em intensidade normal no cabeçalho. Orçamentos antigos usam a logo que ficou salva neles. Sem logo, a página fica sem marca.
 
 Se já usa a versão portátil 1.0, feche-a antes de instalar. Use a mesma conta do Windows para acessar seus orçamentos anteriores.
 

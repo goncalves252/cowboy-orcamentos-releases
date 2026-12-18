@@ -1,0 +1,23 @@
+# Cowboy Orçamentos
+
+Crie orçamentos no Windows, salve o histórico no computador e gere PDFs em formato A4. O cadastro, os cálculos e a exportação funcionam sem internet.
+
+**[Baixar o instalador para Windows x64](https://github.com/goncalves252/cowboy-orcamentos-releases/releases/latest/download/Cowboy-Orcamentos-Setup.exe)**
+
+## Instalar e começar
+
+1. Use Windows 10 ou 11 de 64 bits. Baixe e abra **Cowboy-Orcamentos-Setup.exe**. A instalação vale para a sua conta e dispensa permissões de administrador.
+2. Abra **Cowboy Orçamentos** pelo menu Iniciar. Em **Empresa**, cadastre o nome da loja e, se quiser, inclua o logo.
+3. Em **Orçamentos**, preencha os itens. Use **Ctrl + S** para salvar ou **Salvar PDF** para gerar o documento.
+
+Se já usa a versão portátil 1.0, feche-a antes de instalar. Use a mesma conta do Windows para acessar seus orçamentos anteriores.
+
+## Atualizações
+
+Na aba **Atualizações**, use **Verificar agora** ou mantenha **Verificar automaticamente** ligado. O aplicativo consulta o GitHub ao abrir e a cada seis horas. A instalação depende da sua confirmação. Se houver alterações pendentes, salve-as ou cancele a atualização.
+
+Quando for necessário um novo instalador, escolha **Baixar instalador** e siga as instruções. Para uma instalação manual, use somente o arquivo de instalação acima. O ZIP e o JSON da [versão mais recente](https://github.com/goncalves252/cowboy-orcamentos-releases/releases/latest) são usados pelo atualizador.
+
+## Backup
+
+Seus orçamentos e dados da empresa ficam no computador e são preservados ao desinstalar. Para fazer uma cópia de segurança, feche o aplicativo, pressione **Win + R**, digite `%LOCALAPPDATA%\Cowboy Orcamentos` e copie a pasta para um local seguro.

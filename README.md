@@ -8,7 +8,9 @@ Crie orçamentos no Windows, salve o histórico no computador e gere PDFs em for
 
 1. Use Windows 10 ou 11 de 64 bits. Baixe e abra **Cowboy-Orcamentos-Setup.exe**. A instalação vale para a sua conta e dispensa permissões de administrador.
 2. Abra **Cowboy Orçamentos** pelo menu Iniciar. Em **Empresa**, cadastre o nome da loja e, se quiser, inclua o logo.
-3. Em **Orçamentos**, preencha os itens. Use **Ctrl + S** para salvar ou **Salvar PDF** para gerar o documento.
+3. Em **Orçamentos**, preencha os itens e selecione a forma de pagamento. Se ainda não tiver definido como receber, mantenha **A combinar**.
+4. Em **Desconto**, escolha **R$** ou **%** antes de digitar. Trocar o tipo zera o campo. O percentual aceita até duas casas decimais, como 12,5%. O valor em reais acompanha as alterações dos itens e aparece no PDF.
+5. Use **Ctrl + S** para salvar no histórico ou **Salvar PDF** para gerar o documento. O nome sugerido inclui o cliente e o número do orçamento. Você pode alterá-lo antes de salvar.
 
 Se já usa a versão portátil 1.0, feche-a antes de instalar. Use a mesma conta do Windows para acessar seus orçamentos anteriores.
 
